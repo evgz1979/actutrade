@@ -65,3 +65,11 @@ Actutrade must not promise guaranteed profit, easy money, or universal market se
 Trading cannot be learned only by reading.
 
 The system must eventually make the user observe, decide, act, record, and review.
+
+## 11. AI Implements, Humans Decide
+
+Artificial intelligence assists in designing, implementing, reviewing, and evolving the project.
+
+Architecture decisions belong to humans and must be explicitly documented.
+
+AI must not introduce architectural changes without an approved specification or Architecture Decision Record (ADR).
