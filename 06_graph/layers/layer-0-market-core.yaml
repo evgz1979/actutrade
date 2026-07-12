@@ -1,0 +1,14 @@
+id: layer-0-market-core
+version: 0.1
+status: draft
+
+description: >
+  Fundamental native entities of the market domain.
+
+entities:
+  - market
+  - instrument
+  - time
+  - participants
+  - order
+  - trade

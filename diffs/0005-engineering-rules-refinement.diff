@@ -1,0 +1,60 @@
+Diff ID: 0005
+Title: Engineering Rules Refinement
+Author: Codex
+Reviewer: ChatGPT
+Status: Pending review
+Date: 2026-07-12
+
+--- a/09_engineering/rules/codex-rules.md
++++ b/09_engineering/rules/codex-rules.md
+@@ -3,8 +3,11 @@
+ - Repository language is English.
+ - User communication language is Russian.
+ - The repository is the only source of truth.
++- Read `09_engineering/README.md` before starting any work.
+ - Do not change files unrelated to the task.
+ - Do not invent architecture independently.
+ - If requirements are ambiguous, stop and ask a question.
++- Automatically determine the next TASK number.
++- Automatically determine the next DIFF number.
+ - Commit only after approval.
+ - Push only after commit.
+--- a/09_engineering/rules/repository-structure.md
++++ b/09_engineering/rules/repository-structure.md
+@@ -1,6 +1,9 @@
+ # Repository Structure
+ 
+ - Project documentation and engineering process files live in the repository.
++- Repository is the single source of truth.
++- Chat conversations are not the source of truth.
++- If a repository rule conflicts with an older chat message, use the repository rule and report the conflict.
+ - Engineering process files live under `09_engineering/`.
+ - Review diffs live under `diffs/`.
+ - Do not move or rename repository areas unless a task explicitly requires it.
+--- a/09_engineering/templates/task-template.md
++++ b/09_engineering/templates/task-template.md
+@@ -0,0 +1,17 @@
++# TASK-<id>
++
++## Title
++
++<title>
++
++## Goal
++
++<goal>
++
++## Requirements
++
++- <requirement>
++
++## Completion Criteria
++
++- <criterion>
+--- a/09_engineering/templates/atom-template.yaml
++++ b/09_engineering/templates/atom-template.yaml
+@@ -1,4 +0,0 @@
+-id: <atom-id>
+-type: <type>
+-
+-value: <value>

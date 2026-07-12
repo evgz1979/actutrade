@@ -1,0 +1,75 @@
+Diff ID: 0003
+Title: Layer 0 Market Core
+Author: Codex
+Reviewer: ChatGPT
+Status: Pending review
+Date: 2026-07-12
+
+diff --git a/06_graph/layers/layer-0-market-core.yaml b/06_graph/layers/layer-0-market-core.yaml
+new file mode 100644
+--- /dev/null
++++ b/06_graph/layers/layer-0-market-core.yaml
+@@ -0,0 +1,14 @@
++id: layer-0-market-core
++version: 0.1
++status: draft
++
++description: >
++  Fundamental native entities of the market domain.
++
++entities:
++  - market
++  - instrument
++  - time
++  - participants
++  - order
++  - trade
+
+diff --git a/06_graph/enums/side.yaml b/06_graph/enums/side.yaml
+new file mode 100644
+--- /dev/null
++++ b/06_graph/enums/side.yaml
+@@ -0,0 +1,6 @@
++id: side
++type: enum
++
++values:
++  - bid
++  - ask
+
+diff --git a/06_graph/entities/order.yaml b/06_graph/entities/order.yaml
+new file mode 100644
+--- /dev/null
++++ b/06_graph/entities/order.yaml
+@@ -0,0 +1,8 @@
++id: order
++layer: 0
++type: native
++
++attributes:
++
++  - id: side
++    type: side
+
+diff --git a/06_graph/entities/trade.yaml b/06_graph/entities/trade.yaml
+new file mode 100644
+--- /dev/null
++++ b/06_graph/entities/trade.yaml
+@@ -0,0 +1,17 @@
++id: trade
++layer: 0
++type: native
++
++attributes:
++
++  - id: side
++    type: side
++
++  - id: price
++    type: decimal
++
++  - id: volume
++    type: decimal
++
++  - id: timestamp
++    type: datetime

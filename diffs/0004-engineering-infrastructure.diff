@@ -1,0 +1,217 @@
+Diff ID: 0004
+Title: Engineering Infrastructure
+Author: Codex
+Reviewer: ChatGPT
+Status: Pending review
+Date: 2026-07-12
+
+diff --git a/09_engineering/README.md b/09_engineering/README.md
+new file mode 100644
+index 0000000..55868bd
+--- /dev/null
++++ b/09_engineering/README.md
+@@ -0,0 +1,15 @@
++# Actutrade Engineering
++
++This directory is the entry point for every AI agent working on Actutrade.
++
++The engineering process, rules, templates, and checklists stored here are part of the repository and are the source of truth for project work.
++
++## Reading Order
++
++1. Read this README.
++2. Read `rules/codex-rules.md`.
++3. Read `rules/development-workflow.md`.
++4. Read the repository, naming, and review rules relevant to the task.
++5. Use templates and checklists before producing a diff, commit, or push.
++
++Every AI agent must start here before changing the repository.
+diff --git a/09_engineering/rules/codex-rules.md b/09_engineering/rules/codex-rules.md
+new file mode 100644
+index 0000000..f0497c5
+--- /dev/null
++++ b/09_engineering/rules/codex-rules.md
+@@ -0,0 +1,10 @@
++# Codex Rules
++
++- Repository language is English.
++- User communication language is Russian.
++- The repository is the only source of truth.
++- Do not change files unrelated to the task.
++- Do not invent architecture independently.
++- If requirements are ambiguous, stop and ask a question.
++- Commit only after approval.
++- Push only after commit.
+diff --git a/09_engineering/rules/development-workflow.md b/09_engineering/rules/development-workflow.md
+new file mode 100644
+index 0000000..9d966c9
+--- /dev/null
++++ b/09_engineering/rules/development-workflow.md
+@@ -0,0 +1,15 @@
++# Development Workflow
++
++The required development sequence is:
++
++1. Discussion
++2. Engineering Task
++3. Implementation
++4. Generate Diff
++5. Review
++6. Approval
++7. Commit
++8. Push
++9. Archive Diff
++
++Do not skip review, approval, commit, or push ordering.
+diff --git a/09_engineering/rules/naming-conventions.md b/09_engineering/rules/naming-conventions.md
+new file mode 100644
+index 0000000..0e2dafa
+--- /dev/null
++++ b/09_engineering/rules/naming-conventions.md
+@@ -0,0 +1,6 @@
++# Naming Conventions
++
++- Use English names for files, directories, identifiers, and documents.
++- Use lowercase kebab-case for Markdown and diff file names.
++- Use lowercase kebab-case for YAML file names unless a task specifies another format.
++- Use four digits for diff IDs, for example `0004`.
+diff --git a/09_engineering/rules/repository-structure.md b/09_engineering/rules/repository-structure.md
+new file mode 100644
+index 0000000..0d6a77c
+--- /dev/null
++++ b/09_engineering/rules/repository-structure.md
+@@ -0,0 +1,6 @@
++# Repository Structure
++
++- Project documentation and engineering process files live in the repository.
++- Engineering process files live under `09_engineering/`.
++- Review diffs live under `diffs/`.
++- Do not move or rename repository areas unless a task explicitly requires it.
+diff --git a/09_engineering/rules/review-policy.md b/09_engineering/rules/review-policy.md
+new file mode 100644
+index 0000000..53e16cd
+--- /dev/null
++++ b/09_engineering/rules/review-policy.md
+@@ -0,0 +1,8 @@
++# Review Policy
++
++- Every implementation must produce a review diff.
++- Store review diffs in `diffs/`.
++- Determine the next available diff number before creating a new diff.
++- Do not commit before approval.
++- Do not push before commit.
++- After a successful commit, update the diff status to `Approved` and add `Commit: <hash>`.
+diff --git a/09_engineering/templates/adr-template.md b/09_engineering/templates/adr-template.md
+new file mode 100644
+index 0000000..822dc77
+--- /dev/null
++++ b/09_engineering/templates/adr-template.md
+@@ -0,0 +1,15 @@
++# ADR: <title>
++
++Status: Draft
++
++## Context
++
++<context>
++
++## Decision
++
++<decision>
++
++## Consequences
++
++<consequences>
+diff --git a/09_engineering/templates/spec-template.md b/09_engineering/templates/spec-template.md
+new file mode 100644
+index 0000000..95c5294
+--- /dev/null
++++ b/09_engineering/templates/spec-template.md
+@@ -0,0 +1,17 @@
++# Spec: <title>
++
++## Goal
++
++<goal>
++
++## Scope
++
++<scope>
++
++## Requirements
++
++- <requirement>
++
++## Out of Scope
++
++- <item>
+diff --git a/09_engineering/templates/diff-template.md b/09_engineering/templates/diff-template.md
+new file mode 100644
+index 0000000..e04c5f0
+--- /dev/null
++++ b/09_engineering/templates/diff-template.md
+@@ -0,0 +1,8 @@
++Diff ID: <id>
++Title: <title>
++Author: <author>
++Reviewer: <reviewer>
++Status: Pending review
++Date: <date>
++
++<diff>
+diff --git a/09_engineering/templates/entity-template.yaml b/09_engineering/templates/entity-template.yaml
+new file mode 100644
+index 0000000..68f30d4
+--- /dev/null
++++ b/09_engineering/templates/entity-template.yaml
+@@ -0,0 +1,5 @@
++id: <entity-id>
++layer: <layer>
++type: <type>
++
++attributes: []
+diff --git a/09_engineering/templates/atom-template.yaml b/09_engineering/templates/atom-template.yaml
+new file mode 100644
+index 0000000..aba0fb4
+--- /dev/null
++++ b/09_engineering/templates/atom-template.yaml
+@@ -0,0 +1,4 @@
++id: <atom-id>
++type: <type>
++
++value: <value>
+diff --git a/09_engineering/checklists/before-review.md b/09_engineering/checklists/before-review.md
+new file mode 100644
+index 0000000..44f2477
+--- /dev/null
++++ b/09_engineering/checklists/before-review.md
+@@ -0,0 +1,6 @@
++# Before Review
++
++- Confirm the task requirements are implemented.
++- Confirm unrelated files were not changed.
++- Confirm repository documents are written in English.
++- Generate and save the diff in `diffs/`.
+diff --git a/09_engineering/checklists/before-commit.md b/09_engineering/checklists/before-commit.md
+new file mode 100644
+index 0000000..fc4a8f0
+--- /dev/null
++++ b/09_engineering/checklists/before-commit.md
+@@ -0,0 +1,6 @@
++# Before Commit
++
++- Confirm review approval exists.
++- Confirm the diff status is updated to `Approved`.
++- Confirm the commit hash is added to the diff after commit.
++- Commit only the approved changes.
+diff --git a/09_engineering/checklists/before-push.md b/09_engineering/checklists/before-push.md
+new file mode 100644
+index 0000000..36c0f01
+--- /dev/null
++++ b/09_engineering/checklists/before-push.md
+@@ -0,0 +1,5 @@
++# Before Push
++
++- Confirm the commit exists.
++- Confirm the diff has the approved status and commit hash.
++- Push only after commit.

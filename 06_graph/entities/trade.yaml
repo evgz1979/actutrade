@@ -1,0 +1,17 @@
+id: trade
+layer: 0
+type: native
+
+attributes:
+
+  - id: side
+    type: side
+
+  - id: price
+    type: decimal
+
+  - id: volume
+    type: decimal
+
+  - id: timestamp
+    type: datetime

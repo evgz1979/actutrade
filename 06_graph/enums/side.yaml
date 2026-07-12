@@ -1,0 +1,6 @@
+id: side
+type: enum
+
+values:
+  - bid
+  - ask
