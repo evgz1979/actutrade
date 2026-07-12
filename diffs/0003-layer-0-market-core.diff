@@ -2,8 +2,9 @@ Diff ID: 0003
 Title: Layer 0 Market Core
 Author: Codex
 Reviewer: ChatGPT
-Status: Pending review
+Status: Approved
 Date: 2026-07-12
+Commit: 0d02f5624a33413f787607760de728a3ee6c5dac
 
 diff --git a/06_graph/layers/layer-0-market-core.yaml b/06_graph/layers/layer-0-market-core.yaml
 new file mode 100644

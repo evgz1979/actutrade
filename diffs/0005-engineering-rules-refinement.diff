@@ -2,8 +2,9 @@ Diff ID: 0005
 Title: Engineering Rules Refinement
 Author: Codex
 Reviewer: ChatGPT
-Status: Pending review
+Status: Approved
 Date: 2026-07-12
+Commit: 0d02f5624a33413f787607760de728a3ee6c5dac
 
 --- a/09_engineering/rules/codex-rules.md
 +++ b/09_engineering/rules/codex-rules.md
